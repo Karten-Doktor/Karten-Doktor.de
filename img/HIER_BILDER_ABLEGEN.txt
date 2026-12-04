@@ -1,0 +1,6 @@
+Lege hier folgende Dateien ab (genau so benennen):
+- logo.png              -> dein Karten-Doktor Logo
+- whatsapp-qr.png       -> QR-Code der WhatsApp-Gruppe (WhatsApp: Gruppe > Einladungslink > QR-Code teilen)
+- cardmarket-badge.png  -> nur falls du keinen Badge-Code von Cardmarket nutzt
+- gruener-punkt.png     -> Logo Der Grüne Punkt
+Diese Textdatei kannst du danach löschen.
